@@ -1,5 +1,16 @@
 # Chrome Requiem
 
-A browser game. To play, open `index.html` in a web browser (an internet connection may be needed for libraries loaded from a CDN).
+Free cyberpunk RPG in your browser. Wake in Arcadia Sprawl, 2079, with three days of memory missing and a stranger's voice in your head. Fight, hack and recover your past.
 
-Once GitHub Pages is turned on for this repository, it can be played at `https://<your-username>.github.io/chrome-requiem/`.
+**[▶ Play Chrome Requiem free in your browser](https://0nerror.github.io/chrome-requiem/)**
+
+No download or install needed. Works on desktop and mobile browsers.
+
+## More free browser games
+
+- [Pillar Pals](https://0nerror.github.io/pillar-pals/)
+- [Torchheart](https://0nerror.github.io/torchheart/)
+- [Deadzone Command](https://0nerror.github.io/deadzone-command/)
+- [The Greywater Sigil](https://0nerror.github.io/the-greywater-sigil/)
+- [The Spire That Fell](https://0nerror.github.io/the-spire-that-fell/)
+- [The Hollow Count](https://0nerror.github.io/the-hollow-count/)
